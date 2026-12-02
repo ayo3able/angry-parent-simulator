@@ -1,0 +1,35 @@
+/******************************************
+/* HOT GARBAGE - PLEASE DON'T MIMIC THIS CSS
+/*******************************************/
+
+/* Box Model Hack */
+*{
+  box-sizing: border-box;
+}
+
+/******************************************
+/* LAYOUT
+/*******************************************/
+
+h1, h2, form{
+  text-align: center;
+}
+
+button{
+  display: block;
+  margin: 20px auto;
+}
+input{
+  margin: 5px;
+  width: 20%;
+}
+h2{
+  font-size: 4rem;
+  color: red;
+  font-weight: bold;
+}
+
+
+/******************************************
+/* ADDITIONAL STYLES
+/*******************************************/
